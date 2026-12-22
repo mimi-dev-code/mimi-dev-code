@@ -28,11 +28,11 @@ candy cane, to **Queen Frostbite**, an ice cream queen who freezes the floor und
 
 #### 🦸 Pick your hero
 
-<img src="https://raw.githubusercontent.com/mimi-dev-code/jett-sherbet/main/docs/screenshots/heroes.jpg" alt="Jett, Luna, Pip and Bruno" width="100%">
+<img src="https://raw.githubusercontent.com/mimi-dev-code/jett-sherbet/main/docs/screenshots/heroes.jpg" alt="Jett, Luna, Pip, Bruno, Ziggy and Coco" width="100%">
 
-| 🥷 Jett Sherbet | 🧙 Luna Floss | 🧊 Pip Popsicle | 🔨 Bruno Brittle |
-|---|---|---|---|
-| Super-fast ninja | Wizard with homing magic | Freezes enemies | Giant rock-candy hammer |
+| 🥷 Jett Sherbet | 🧙 Luna Floss | 🧊 Pip Popsicle | 🔨 Bruno Brittle | 🍋 Ziggy Zest | 🍫 Coco Truffle |
+|---|---|---|---|---|---|
+| Super-fast ninja | Wizard with homing magic | Freezes enemies | Giant rock-candy hammer | Lemon boomerang | Knight with a cocoa shield |
 
 ## 🗺️ What I'm working on
 
@@ -40,7 +40,7 @@ candy cane, to **Queen Frostbite**, an ice cream queen who freezes the floor und
 - [x] Jett Sherbet, Level 2: The Cocoa Volcano 🌋
 - [x] Jett Sherbet, Level 3: Sakura Valley 🌸
 - [x] Jett Sherbet, Level 4: The Frozen Sundae 🍨
-- [x] Four heroes, with magic wands and aim assist
+- [x] Six heroes, and bosses with weaknesses
 - [ ] World 2: **top secret** 🤫
 - [ ] More games, all different!
 
