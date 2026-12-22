@@ -2,16 +2,18 @@
 
 <img src="https://raw.githubusercontent.com/mimi-dev-code/jett-sherbet/main/public/app-icon-192.png" alt="Jett Sherbet, a popping-candy ninja" width="130">
 
-# Hi, I'm Mimi! 👋🍭
+# Hi, I'm Mimi! 👋
 
-### I make games full of candy, ninjas and very angry biscuits.
+### I make games you can play right in your browser. 🎮
 
-[![Play my game](https://img.shields.io/badge/▶_PLAY_MY_GAME-ff4fa8?style=for-the-badge)](https://mimi-dev-code.github.io/jett-sherbet/)
+[![Play my game](https://img.shields.io/badge/▶_PLAY_MY_LATEST_GAME-ff4fa8?style=for-the-badge)](https://mimi-dev-code.github.io/jett-sherbet/)
 [![See the code](https://img.shields.io/badge/SEE_THE_CODE-8a5cff?style=for-the-badge&logo=github)](https://github.com/mimi-dev-code/jett-sherbet)
 
 </div>
 
-## ⚡ My game: Jett Sherbet and the Shattered Worlds
+## 🎮 My games
+
+### ⚡ Jett Sherbet and the Shattered Worlds
 
 <a href="https://mimi-dev-code.github.io/jett-sherbet/"><img src="https://raw.githubusercontent.com/mimi-dev-code/jett-sherbet/main/docs/screenshots/title.jpg" alt="Play Jett Sherbet and the Shattered Worlds" width="100%"></a>
 
@@ -20,7 +22,7 @@ The Shattered Star has broken, and its pieces are scattered across the worlds. P
 
 **It's free, and it works on phones, tablets and computers.** [Play it now!](https://mimi-dev-code.github.io/jett-sherbet/)
 
-## 🦸 Pick your hero
+#### 🦸 Pick your hero
 
 <img src="https://raw.githubusercontent.com/mimi-dev-code/jett-sherbet/main/docs/screenshots/heroes.jpg" alt="Jett, Luna, Pip and Bruno" width="100%">
 
@@ -30,9 +32,10 @@ The Shattered Star has broken, and its pieces are scattered across the worlds. P
 
 ## 🗺️ What I'm working on
 
-- [x] World 1: Candy World
+- [x] Jett Sherbet, World 1: Candy World
 - [x] Four heroes, with magic wands and aim assist
 - [ ] World 2: **top secret** 🤫
+- [ ] More games, all different!
 
 ## 🐞 Found a bug?
 
@@ -46,6 +49,6 @@ The Shattered Star has broken, and its pieces are scattered across the worlds. P
 
 <div align="center">
 
-**Thanks for visiting. Stay fizzy!** ⚡🍬
+**Thanks for visiting, and have fun playing!** 🎮
 
 </div>
