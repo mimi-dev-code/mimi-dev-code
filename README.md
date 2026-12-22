@@ -17,10 +17,14 @@
 <a href="https://github.com/mimi-dev-code/jett-sherbet"><img src="https://raw.githubusercontent.com/mimi-dev-code/jett-sherbet/main/docs/screenshots/title.jpg" alt="Open the Jett Sherbet and the Shattered Worlds page" width="100%"></a>
 
 The Shattered Star has broken, and its pieces are scattered across the worlds. Pick a hero, race through
-**Candy World**, and take on **Lord Gingerdread**, a giant biscuit with a sharpened candy cane, and
-**King Mallowmaw**, a flaming marshmallow with a toasting fork.
+**Candy World**, and take on four very sugary villains, from **Lord Gingerdread**, a giant biscuit with a sharpened
+candy cane, to **Queen Frostbite**, an ice cream queen who freezes the floor under your feet.
 
 **It's free, and it works on phones, tablets and computers.** [Read the story, meet the heroes and play it here!](https://github.com/mimi-dev-code/jett-sherbet)
+
+#### 🧊 New: free the frozen villagers
+
+<img src="https://raw.githubusercontent.com/mimi-dev-code/jett-sherbet/main/docs/screenshots/villagers.jpg" alt="Jett finding an ice cream villager frozen in a block of ice" width="100%">
 
 #### 🦸 Pick your hero
 
