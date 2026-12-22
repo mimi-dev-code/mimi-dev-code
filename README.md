@@ -34,6 +34,10 @@ The Shattered Star has broken, and its pieces are scattered across the worlds. P
 - [x] Four heroes, with magic wands and aim assist
 - [ ] World 2: **top secret** 🤫
 
+## 🐞 Found a bug?
+
+[Tell me about it here](https://github.com/mimi-dev-code/jett-sherbet/issues/new/choose) and I'll try to fix it. Ideas are welcome too! 💡
+
 ## 🛠️ Made with
 
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178c6?style=for-the-badge&logo=typescript&logoColor=white)
