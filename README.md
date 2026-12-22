@@ -17,14 +17,14 @@
 <a href="https://github.com/mimi-dev-code/jett-sherbet"><img src="https://raw.githubusercontent.com/mimi-dev-code/jett-sherbet/main/docs/screenshots/title.jpg" alt="Open the Jett Sherbet and the Shattered Worlds page" width="100%"></a>
 
 The Shattered Star has broken, and its pieces are scattered across the worlds. Pick a hero, race through
-**Candy World**, and take on four very sugary villains, from **Lord Gingerdread**, a giant biscuit with a sharpened
-candy cane, to **Queen Frostbite**, an ice cream queen who freezes the floor under your feet.
+**Candy World**, and take on five villains, from **Lord Gingerdread**, a giant biscuit with a sharpened
+candy cane, to **Bitter**, a living shadow who stole all the colour from the world.
 
 **It's free, and it works on phones, tablets and computers.** [Read the story, meet the heroes and play it here!](https://github.com/mimi-dev-code/jett-sherbet)
 
-#### 🧊 New: free the frozen villagers
+#### 🌈 New: bring the colour back
 
-<img src="https://raw.githubusercontent.com/mimi-dev-code/jett-sherbet/main/docs/screenshots/villagers.jpg" alt="Jett finding an ice cream villager frozen in a block of ice" width="100%">
+<img src="https://raw.githubusercontent.com/mimi-dev-code/jett-sherbet/main/docs/screenshots/faded.jpg" alt="Jett in The Faded World, where colour is coming back to a grey land" width="100%">
 
 #### 🦸 Pick your hero
 
@@ -40,6 +40,7 @@ candy cane, to **Queen Frostbite**, an ice cream queen who freezes the floor und
 - [x] Jett Sherbet, Level 2: The Cocoa Volcano 🌋
 - [x] Jett Sherbet, Level 3: Sakura Valley 🌸
 - [x] Jett Sherbet, Level 4: The Frozen Sundae 🍨
+- [x] Jett Sherbet, Level 5: The Faded World, and the end of the story 🌈
 - [x] Six heroes, and bosses with weaknesses
 - [x] A Star Shop, to spend the stars you find ⭐
 - [ ] World 2: **top secret** 🤫
