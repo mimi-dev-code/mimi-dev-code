@@ -17,7 +17,8 @@
 <a href="https://github.com/mimi-dev-code/jett-sherbet"><img src="https://raw.githubusercontent.com/mimi-dev-code/jett-sherbet/main/docs/screenshots/title.jpg" alt="Open the Jett Sherbet and the Shattered Worlds page" width="100%"></a>
 
 The Shattered Star has broken, and its pieces are scattered across the worlds. Pick a hero, race through
-**Candy World** and take on **Lord Gingerdread**, a giant biscuit with a sharpened candy cane.
+**Candy World**, and take on **Lord Gingerdread**, a giant biscuit with a sharpened candy cane, and
+**King Mallowmaw**, a flaming marshmallow with a toasting fork.
 
 **It's free, and it works on phones, tablets and computers.** [Read the story, meet the heroes and play it here!](https://github.com/mimi-dev-code/jett-sherbet)
 
@@ -31,7 +32,8 @@ The Shattered Star has broken, and its pieces are scattered across the worlds. P
 
 ## 🗺️ What I'm working on
 
-- [x] Jett Sherbet, World 1: Candy World
+- [x] Jett Sherbet, Level 1: The Sugar Peaks
+- [x] Jett Sherbet, Level 2: The Cocoa Volcano 🌋
 - [x] Four heroes, with magic wands and aim assist
 - [ ] World 2: **top secret** 🤫
 - [ ] More games, all different!
