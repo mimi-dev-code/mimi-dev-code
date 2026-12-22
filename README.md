@@ -6,8 +6,7 @@
 
 ### I make games you can play right in your browser. 🎮
 
-[![Play my game](https://img.shields.io/badge/▶_PLAY_MY_LATEST_GAME-ff4fa8?style=for-the-badge)](https://mimi-dev-code.github.io/jett-sherbet/)
-[![See the code](https://img.shields.io/badge/SEE_THE_CODE-8a5cff?style=for-the-badge&logo=github)](https://github.com/mimi-dev-code/jett-sherbet)
+[![See my latest game](https://img.shields.io/badge/🎮_SEE_MY_LATEST_GAME-ff4fa8?style=for-the-badge)](https://github.com/mimi-dev-code/jett-sherbet)
 
 </div>
 
@@ -15,12 +14,12 @@
 
 ### ⚡ Jett Sherbet and the Shattered Worlds
 
-<a href="https://mimi-dev-code.github.io/jett-sherbet/"><img src="https://raw.githubusercontent.com/mimi-dev-code/jett-sherbet/main/docs/screenshots/title.jpg" alt="Play Jett Sherbet and the Shattered Worlds" width="100%"></a>
+<a href="https://github.com/mimi-dev-code/jett-sherbet"><img src="https://raw.githubusercontent.com/mimi-dev-code/jett-sherbet/main/docs/screenshots/title.jpg" alt="Open the Jett Sherbet and the Shattered Worlds page" width="100%"></a>
 
 The Shattered Star has broken, and its pieces are scattered across the worlds. Pick a hero, race through
 **Candy World** and take on **Lord Gingerdread**, a giant biscuit with a sharpened candy cane.
 
-**It's free, and it works on phones, tablets and computers.** [Play it now!](https://mimi-dev-code.github.io/jett-sherbet/)
+**It's free, and it works on phones, tablets and computers.** [Read the story, meet the heroes and play it here!](https://github.com/mimi-dev-code/jett-sherbet)
 
 #### 🦸 Pick your hero
 
