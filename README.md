@@ -35,6 +35,7 @@ The Shattered Star has broken, and its pieces are scattered across the worlds. P
 - [x] Jett Sherbet, Level 1: The Sugar Peaks
 - [x] Jett Sherbet, Level 2: The Cocoa Volcano 🌋
 - [x] Jett Sherbet, Level 3: Sakura Valley 🌸
+- [x] Jett Sherbet, Level 4: The Frozen Sundae 🍨
 - [x] Four heroes, with magic wands and aim assist
 - [ ] World 2: **top secret** 🤫
 - [ ] More games, all different!
