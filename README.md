@@ -41,6 +41,7 @@ candy cane, to **Queen Frostbite**, an ice cream queen who freezes the floor und
 - [x] Jett Sherbet, Level 3: Sakura Valley 🌸
 - [x] Jett Sherbet, Level 4: The Frozen Sundae 🍨
 - [x] Six heroes, and bosses with weaknesses
+- [x] A Star Shop, to spend the stars you find ⭐
 - [ ] World 2: **top secret** 🤫
 - [ ] More games, all different!
 
